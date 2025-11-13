@@ -1,4 +1,5 @@
 import Card from "./Card"
+import { Link } from "react-router-dom"
 
 const HomeCards = () => {
   return (
@@ -6,28 +7,28 @@ const HomeCards = () => {
         <div className="container-xl lg:container m-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 rounded-lg">
             <Card bg="bg-gray-100">
-              <h2 className="text-2xl font-bold">For Developers</h2>
+              <h2 className="text-2xl font-bold">Para Desenvolvedores</h2>
               <p className="mt-2 mb-4">
-                Browse our React jobs and start your career today
+                  Busque entre diversas vagas de emprego para desenvolvedores React
               </p>
-              <a
-                href="/jobs.html"
+              <Link
+                to="/jobs"
                 className="inline-block bg-black text-white rounded-lg px-4 py-2 hover:bg-gray-700"
               >
-                Browse Jobs
-              </a>
+                Buscar Vagas
+              </Link>
             </Card>
             <Card bg="bg-indigo-100">
-              <h2 className="text-2xl font-bold">For Employers</h2>
+              <h2 className="text-2xl font-bold">Para Empregadores</h2>
               <p className="mt-2 mb-4">
-                List your job to find the perfect developer for the role
+                Liste sua vaga para encontrar o desenvolvedor perfeito para o cargo
               </p>
-              <a
-                href="/add-job.html"
+              <Link
+                to="/add-job"
                 className="inline-block bg-indigo-500 text-white rounded-lg px-4 py-2 hover:bg-indigo-600"
               >
-                Add Job
-              </a>
+                Adicionar Vaga
+              </Link>
             </Card>
           </div>
         </div>

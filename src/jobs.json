@@ -1,86 +1,88 @@
-[
+{
+  "jobs": [
     {
-        "id": "1",
-        "title": "Desenvolvedor React Sênior",
-        "type": "Tempo integral",
-        "description": "Estamos procurando um(a) Desenvolvedor(a) Front-End talentoso(a) para integrar nossa equipe em Boston, MA. O(a) candidato(a) ideal terá sólidas habilidades em HTML, CSS e JavaScript, com experiência em frameworks modernos como React ou Angular.",
-        "location": "Boston, MA",
-        "salary": "US$ 5.833,33 - US$ 6.666,67 por mês",
-        "company": {
-            "name": "NewTek Solutions",
-            "description": "NewTek Solutions é uma empresa tecnológica líder, especializada em desenvolvimento web e soluções digitais. Orgulhamo-nos de entregar produtos e serviços de alta qualidade aos nossos clientes, promovendo um ambiente de trabalho colaborativo e inovador.",
-            "contactEmail": "contact@teksolutions.com",
-            "contactPhone": "555-555-5555"
-        }
+      "id": "1",
+      "title": "Desenvolvedor React Sênior",
+      "type": "Tempo integral",
+      "location": "Boston, MA",
+      "description": "Estamos procurando um(a) Desenvolvedor(a) Front-End talentoso(a) para integrar nossa equipe em Boston, MA. O(a) candidato(a) ideal terá sólidas habilidades em HTML, CSS e JavaScript, com experiência em frameworks modernos como React ou Angular.",
+      "salary": "US$ 5.833,33 - US$ 6.666,67 por mês",
+      "company": {
+        "name": "NewTek Solutions",
+        "description": "NewTek Solutions é uma empresa tecnológica líder, especializada em desenvolvimento web e soluções digitais. Orgulhamo-nos de entregar produtos e serviços de alta qualidade aos nossos clientes, promovendo um ambiente de trabalho colaborativo e inovador.",
+        "contactEmail": "contact@teksolutions.com",
+        "contactPhone": "555-555-5555"
+      }
     },
     {
-        "id": "2",
-        "title": "Engenheiro Front-End (React & Redux)",
-        "type": "Tempo integral",
-        "location": "Miami, FL",
-        "description": "Junte-se à nossa equipe em Miami, FL. Procuramos uma pessoa motivada, apaixonada por construir aplicações web bonitas e responsivas. Experiência em princípios de UI/UX e atenção aos detalhes são altamente desejáveis.",
-        "salary": "US$ 5.833,33 - US$ 6.666,67 por mês",
-        "company": {
-            "name": "Veneer Solutions",
-            "description": "Veneer Solutions é uma agência criativa especializada em design e desenvolvimento digital. Nossa equipe se dedica a ultrapassar os limites da criatividade e inovação para entregar resultados excepcionais aos clientes.",
-            "contactEmail": "contact@loremipsum.com",
-            "contactPhone": "555-555-5555"
-        }
+      "id": "2",
+      "title": "Engenheiro Front-End (React & Redux)",
+      "type": "Tempo integral",
+      "location": "Miami, FL",
+      "description": "Junte-se à nossa equipe em Miami, FL. Procuramos uma pessoa motivada, apaixonada por construir aplicações web bonitas e responsivas. Experiência em princípios de UI/UX e atenção aos detalhes são altamente desejáveis.",
+      "salary": "US$ 5.833,33 - US$ 6.666,67 por mês",
+      "company": {
+        "name": "Veneer Solutions",
+        "description": "Veneer Solutions é uma agência criativa especializada em design e desenvolvimento digital. Nossa equipe se dedica a ultrapassar os limites da criatividade e inovação para entregar resultados excepcionais aos clientes.",
+        "contactEmail": "contact@loremipsum.com",
+        "contactPhone": "555-555-5555"
+      }
     },
     {
-        "id": "3",
-        "title": "Desenvolvedor React.js",
-        "type": "Tempo integral",
-        "location": "Brooklyn, NY",
-        "description": "Você é apaixonado(a) por desenvolvimento front-end? Junte-se à nossa equipe em Brooklyn, NY, e trabalhe em projetos empolgantes que fazem a diferença. Oferecemos remuneração competitiva e um ambiente colaborativo onde suas ideias são valorizadas.",
-        "salary": "US$ 5.833,33 - US$ 6.666,67 por mês",
-        "company": {
-            "name": "Dolor Cloud",
-            "description": "Dolor Cloud é uma empresa de tecnologia especializada em soluções digitais para empresas de todos os portes. Com foco em inovação e satisfação do cliente, estamos comprometidos em entregar produtos e serviços de ponta.",
-            "contactEmail": "contact@dolorsitamet.com",
-            "contactPhone": "555-555-5555"
-        }
+      "id": "3",
+      "title": "Desenvolvedor React.js",
+      "type": "Tempo integral",
+      "location": "Brooklyn, NY",
+      "description": "Você é apaixonado(a) por desenvolvimento front-end? Junte-se à nossa equipe em Brooklyn, NY, e trabalhe em projetos empolgantes que fazem a diferença. Oferecemos remuneração competitiva e um ambiente colaborativo onde suas ideias são valorizadas.",
+      "salary": "US$ 5.833,33 - US$ 6.666,67 por mês",
+      "company": {
+        "name": "Dolor Cloud",
+        "description": "Dolor Cloud é uma empresa de tecnologia especializada em soluções digitais para empresas de todos os portes. Com foco em inovação e satisfação do cliente, estamos comprometidos em entregar produtos e serviços de ponta.",
+        "contactEmail": "contact@dolorsitamet.com",
+        "contactPhone": "555-555-5555"
+      }
     },
     {
-        "id": "4",
-        "title": "Desenvolvedor Front-End (Meio Período)",
-        "type": "Meio período",
-        "description": "Junte-se à nossa equipe como Desenvolvedor(a) Front-End em regime meio período em Phoenix, AZ. Procuramos uma pessoa automotivada, com paixão por criar experiências de usuário envolventes. Esta posição oferece horário flexível e possibilidade de trabalho remoto.",
-        "location": "Phoenix, AZ",
-        "salary": "US$ 5.000,00 - US$ 5.833,33 por mês",
-        "company": {
-            "name": "Alpha Elite",
-            "description": "Alpha Elite é uma startup dinâmica especializada em marketing digital e desenvolvimento web. Estamos comprometidos em fomentar um local de trabalho diverso e inclusivo onde criatividade e inovação prosperam.",
-            "contactEmail": "contact@adipisicingelit.com",
-            "contactPhone": "555-555-5555"
-        }
+      "id": "4",
+      "title": "Desenvolvedor Front-End (Meio Período) parte 2",
+      "type": "Meio período",
+      "location": "Phoenix, AZ",
+      "description": "Junte-se à nossa equipe como Desenvolvedor(a) Front-End em regime meio período em Phoenix, AZ. Procuramos uma pessoa automotivada, com paixão por criar experiências de usuário envolventes. Esta posição oferece horário flexível e possibilidade de trabalho remoto.",
+      "salary": "US$ 5.000,00 - US$ 5.833,33 por mês",
+      "company": {
+        "name": "Alpha Elite",
+        "description": "Alpha Elite é uma startup dinâmica especializada em marketing digital e desenvolvimento web. Estamos comprometidos em fomentar um local de trabalho diverso e inclusivo onde criatividade e inovação prosperam.",
+        "contactEmail": "contact@adipisicingelit.com",
+        "contactPhone": "555-555-5555"
+      }
     },
     {
-        "id": "5",
-        "title": "Desenvolvedor Full Stack React",
-        "type": "Tempo integral",
-        "description": "Oportunidade empolgante para Desenvolvedor(a) Full Stack React em tempo integral em Atlanta, GA. Buscamos uma pessoa talentosa, apaixonada por construir aplicações web elegantes e escaláveis. Junte-se à nossa equipe e faça a diferença!",
-        "location": "Atlanta, GA",
-        "salary": "US$ 7.500,00 - US$ 8.333,33 por mês",
-        "company": {
-            "name": "Browning Technologies",
-            "description": "Browning Technologies é uma empresa de tecnologia em rápido crescimento, especializada em soluções de comércio eletrônico. Oferecemos um ambiente de trabalho dinâmico e colaborativo onde os funcionários são incentivados a pensar de forma criativa e inovar.",
-            "contactEmail": "contact@consecteturadipisicing.com",
-            "contactPhone": "555-555-5555"
-        }
+      "id": "5",
+      "title": "Desenvolvedor Full Stack React",
+      "type": "Tempo integral",
+      "description": "Oportunidade empolgante para Desenvolvedor(a) Full Stack React em tempo integral em Atlanta, GA. Buscamos uma pessoa talentosa, apaixonada por construir aplicações web elegantes e escaláveis. Junte-se à nossa equipe e faça a diferença!",
+      "location": "Atlanta, GA",
+      "salary": "US$ 7.500,00 - US$ 8.333,33 por mês",
+      "company": {
+        "name": "Browning Technologies",
+        "description": "Browning Technologies é uma empresa de tecnologia em rápido crescimento, especializada em soluções de comércio eletrônico. Oferecemos um ambiente de trabalho dinâmico e colaborativo onde os funcionários são incentivados a pensar de forma criativa e inovar.",
+        "contactEmail": "contact@consecteturadipisicing.com",
+        "contactPhone": "555-555-5555"
+      }
     },
     {
-        "id": "6",
-        "title": "Desenvolvedor React Native",
-        "type": "Tempo integral",
-        "description": "Junte-se à nossa equipe como Desenvolvedor(a) Front-End em Portland, OR. Buscamos uma pessoa habilidosa e entusiasta para nos ajudar a criar soluções web inovadoras. Salário competitivo e pacote de benefícios atrativo.",
-        "location": "Portland, OR",
-        "salary": "US$ 8.333,33 - US$ 9.166,67 por mês",
-        "company": {
-            "name": "Port Solutions INC",
-            "description": "Port Solutions é uma empresa líder em tecnologia, especializada em desenvolvimento de software e marketing digital. Estamos comprometidos em fornecer soluções inovadoras aos nossos clientes e um ambiente de trabalho de suporte e recompensa aos nossos colaboradores.",
-            "contactEmail": "contact@ipsumlorem.com",
-            "contactPhone": "555-555-5555"
-        }
+      "id": "6",
+      "title": "Desenvolvedor React Native",
+      "type": "Tempo integral",
+      "description": "Junte-se à nossa equipe como Desenvolvedor(a) Front-End em Portland, OR. Buscamos uma pessoa habilidosa e entusiasta para nos ajudar a criar soluções web inovadoras. Salário competitivo e pacote de benefícios atrativo.",
+      "location": "Portland, OR",
+      "salary": "US$ 8.333,33 - US$ 9.166,67 por mês",
+      "company": {
+        "name": "Port Solutions INC",
+        "description": "Port Solutions é uma empresa líder em tecnologia, especializada em desenvolvimento de software e marketing digital. Estamos comprometidos em fornecer soluções inovadoras aos nossos clientes e um ambiente de trabalho de suporte e recompensa aos nossos colaboradores.",
+        "contactEmail": "contact@ipsumlorem.com",
+        "contactPhone": "555-555-5555"
+      }
     }
-]
+  ]
+}
